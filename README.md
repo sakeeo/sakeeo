@@ -14,7 +14,7 @@
 
 ### About Me
 - 🚀 **Full-Stack Engineering:** 10+ years designing & scaling web platforms using **PHP (Laravel, CodeIgniter)**, **Python**, **Node.js**, **TypeScript**, **React**, and **Next.js**.
-- 🤖 **AI & Automation:** Building practical **LLM**, **RAG** (*Retrieval-Augmented Generation*), and chatbot systems — from WhatsApp AI assistants to AI-powered CRM and enterprise intelligence platforms.
+- 🤖 **AI & Automation:** Building practical **LLM**, **RAG** (*Retrieval-Augmented Generation*), and chatbot systems, from WhatsApp AI assistants to AI-powered CRM and enterprise intelligence platforms.
 - ⚡ **Technical SEO & Performance:** Optimizing **Core Web Vitals**, page speed, and clean site architecture for organic growth.
 - 🛡️ **Web Security & Mentoring:** Cyber Security Trainer at **Satinduk BAIS TNI** (60 participants, **93% pass rate** for Junior Pentester certification).
 
@@ -48,11 +48,12 @@
 
 | Project | Stack | Description |
 | --- | --- | --- |
-| [**nawa.ai**](https://github.com/sakeeo/nawa.ai) | Python | Enterprise Intelligence & Automation Platform |
-| [**AI-Powered-CRM**](https://github.com/sakeeo/AI-Powered-CRM) | TypeScript | AI-enhanced Customer Relationship Management system |
-| [**AutoBot**](https://github.com/sakeeo/AutoBot) | TypeScript | AI Assistant for WhatsApp automation |
-| [**Seo-Intelligence-Agent**](https://github.com/sakeeo/Seo-Intelligence-Agent) | AI / SEO | Automated SEO analysis & intelligence agent |
-| [**api-seo-on-page**](https://github.com/sakeeo/api-seo-on-page) | TypeScript / Node.js | On-Page SEO analysis API |
+| [**Theocosma**](https://github.com/sakeeo/Theocosma) | PHP, Laravel 13, Tailwind CSS v4, Alpine.js | Custom company profile website & editorial CMS without Filament: 11-section page builder, Tiptap blog editor, WebP/SVG media vault, technical SEO (JSON-LD, sitemap, cached redirects), RBAC (3 roles, 21 permissions), zero N+1 queries, and Pest/PHPStan checks. |
+| [**AI-Powered-CRM**](https://github.com/sakeeo/AI-Powered-CRM) | TypeScript, Next.js, PostgreSQL, Prisma, Redis | Multi-tenant SaaS CRM covering lead acquisition, sales pipeline conversion, and customer retention, built with modular-monolith tenant scoping, multi-provider AI SDK, BullMQ background workers, MinIO storage, and Vitest/Playwright tests. |
+| [**AutoBot**](https://github.com/sakeeo/AutoBot) | TypeScript, Next.js, Node.js, SQLite FTS5 | Self-hosted WhatsApp AI assistant grounded strictly in business documents and Google Sheets, featuring a relevance gate, human handoff, split web/worker security architecture, Argon2 + mandatory TOTP auth, and audit logging. |
+| [**VibeGuard**](https://github.com/sakeeo/vibeguard) | TypeScript, Next.js, SQLite, MCP | Local security scanner for AI-built apps (published on [npm](https://www.npmjs.com/package/@muhammadlim/vibeguard) with [live demo](https://sakeeo.github.io/vibeguard/)): 23 rules detecting exposed Supabase/Firebase data, leaked secrets, and unsafe webhooks, with A to F grading, CLI, dashboard, SARIF, and MCP server. |
+| [**NAWA.AI**](https://github.com/sakeeo/nawa.ai) | Python, FastAPI, Next.js, PostgreSQL, pgvector | Self-hosted, offline-capable enterprise intelligence platform: hybrid document RAG with numbered citations, guarded read-only text-to-SQL business analytics with YAML semantic layer, and human-in-the-loop AI agents. |
+| [**google/osv-scanner**](https://github.com/google/osv-scanner) | Go | Open-source contributor to Google's vulnerability scanner ([merged PR #3352](https://github.com/google/osv-scanner/pull/3352): fixed test snapshot masking so UUIDs inside working directory paths are preserved). |
 
 ---
 
