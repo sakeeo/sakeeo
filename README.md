@@ -5,6 +5,7 @@
 **Full-Stack Software Engineer & AI Engineer**  
 *10+ years building scalable enterprise web apps, AI-powered automation, and high-performing digital platforms.*
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-13213F?style=for-the-badge&logo=astro&logoColor=white)](https://sakeeo.github.io/Portofolio/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muhammad-salim-090556215/)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ig.muhammadlim@gmail.com)
 
